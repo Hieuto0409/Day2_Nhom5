@@ -1,0 +1,36 @@
+# ==========================================
+# STM32CubeIDE / Eclipse C/C++ .gitignore
+# ==========================================
+
+# Thư mục chứa kết quả biên dịch (Build outputs)
+Debug/
+Release/
+build/
+
+# Các tệp thực thi và tệp đối tượng (Compiled Object files)
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.su
+*.bak
+
+# Cấu hình IDE và file tạm của Eclipse/STM32CubeIDE
+.metadata/
+*.launch
+# Bỏ comment dòng dưới nếu bạn không muốn đẩy cấu hình IDE lên Git
+# .settings/
+# .project
+# .cproject
+
+# Tệp hệ điều hành phát sinh (OS generated files)
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
